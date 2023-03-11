@@ -11,11 +11,11 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 1 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Zahtjev | Kreiranje sustava login-a u aplikaciju|
+| Obrazloženje | Sustav je potrebno osigurati od pokušaja ulaza neželjenih korisnika te u svrhe zaštite podataka prema GDPR-u |
+| Način provjere | Svaki kolegij ima svoju lozinku te je potrebno unijeti login od tog kolegija te login od nastavnika koji ulazi u aplikaciju |
+| Prioriteti [1-5] | 1 |
+| Izvor/Porijeklo | Zahtjevi za softver Evaluation Manager |
 
 | Identifikator | 2 |
 | -| -
