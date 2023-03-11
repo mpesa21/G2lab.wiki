@@ -1,6 +1,10 @@
- # Korisnički zahtjevi za softver Evaluation Manager
+Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe kolegija Programsko inžinjerstvo na Fakultetu organizacije i informatike! 
+
+# Korisnički zahtjevi za softver Evaluation Manager
 
 |2. | Općeniti opis | |          
 |-| -| -
 |2.1 | Perspektive proizvoda |Evaluation Manager predstavlja zamjenu za stari sustav(tablični kalkulator) praćenja kontinuiranog praćenja studenata FOI-a. Softver Evaluation Manager predstavlja lokalno bazirano programsko rješenje koje koristi centraliziranu bazu podataka koju koristi krajnji korisnik na svom osobnom računalu, tj. podatci su dijeljeni samo između nastavnika. Softver neće biti povezan s nikakvim sustavom koji nije dio Evaluation Managera, ali je predviđen uvoz podataka sa sustava ISVU-a. Nije predviđeno te nema potrebe za korištenjem vanjskih hardvera i drugih komunikacijskih tehnologija tj. servera upravo zbog toga što se izvodi kod krajnjeg korisnika i nije sam po sebi računalno zahtjevan.| 
 |2.2 | Funkcije proizvoda |Evaluation Manager će u sklopu softvera omogućiti korisnicima ograničavanje pristupa evidenciji te definiranje modela praćenja kolegija, tj. nastavnik ima mogućnost pravovremeno donijeti izmjene u slučaju promjene unutar kontinuiranog praćenja. Također nastavnik može unijeti studente te evidentirati ostvarene bodove studenta. Softver će sam dati prijedlog ocjene kontinuiranog praćenja te je nastavnik u mogućnosti donijeti drugačiju odluku i ostaviti napomenu u slučaju toga. Te na kraju semestra program nudi ispis rezultata. |
+
+# Funkcionalni zahtjevi za softver Evaluation Manager
