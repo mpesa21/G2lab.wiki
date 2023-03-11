@@ -8,3 +8,44 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 |2.2 | Funkcije proizvoda |Evaluation Manager će u sklopu softvera omogućiti korisnicima ograničavanje pristupa evidenciji te definiranje modela praćenja kolegija, tj. nastavnik ima mogućnost pravovremeno donijeti izmjene u slučaju promjene unutar kontinuiranog praćenja. Također nastavnik može unijeti studente te evidentirati ostvarene bodove studenta. Softver će sam dati prijedlog ocjene kontinuiranog praćenja te je nastavnik u mogućnosti donijeti drugačiju odluku i ostaviti napomenu u slučaju toga. Te na kraju semestra program nudi ispis rezultata. |
 
 # Funkcionalni zahtjevi za softver Evaluation Manager
+
+| Identifikator | 1 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |
+
+| Identifikator | 2 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |
+
+| Identifikator | 3 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |
+
+| Identifikator | 4 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |
+
+| Identifikator | 5 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |
+
