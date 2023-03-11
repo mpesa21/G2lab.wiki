@@ -20,14 +20,14 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Identifikator | 2 |
 | -| -
 | Zahtjev | Kreiranje načina prikaza podataka pojedinog studenta u kolegiju |
-| Obrazloženje | Ako je nastavniku potrebno izdvojiti nekog studenta na kolegiju kreirati brzi pristup tim podatcima kako bi imao pristup njegovim/njezinim podatcima na kolegiju |
+| Obrazloženje | Ako je nastavniku potrebno izdvojiti nekog studenta na kolegiju, potrebno je kreirati brzi pristup tim podatcima kako bi imao pristup njegovim/njezinim podatcima na kolegiju |
 | Način provjere | Pokušaj pregleda podataka 5 studenata/studentica na zadanom kolegiju |
 | Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 3 |
 | -| -
-| Zahtjev | |
+| Zahtjev | Mogućnost unosa  |
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
