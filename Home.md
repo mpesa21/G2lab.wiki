@@ -31,7 +31,7 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 4 |
 | -| -
@@ -39,7 +39,7 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 5 |
 | -| -
@@ -47,5 +47,37 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
+
+| Identifikator | 6 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
+
+| Identifikator | 7 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
+
+| Identifikator | 8 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
+
+| Identifikator | 9 |
+| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
