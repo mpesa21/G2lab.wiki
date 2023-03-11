@@ -13,7 +13,7 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | -| -
 | Zahtjev | Kreiranje sustava login-a u aplikaciju|
 | Obrazloženje | Sustav je potrebno osigurati od pokušaja ulaza neželjenih korisnika te u svrhe zaštite podataka prema GDPR-u |
-| Način provjere | Svaki kolegij ima svoju lozinku te je potrebno unijeti login od tog kolegija te login od nastavnika koji ulazi u aplikaciju |
+| Način provjere | Svaki kolegij ima svoju lozinku te je potrebno unijeti login od tog kolegija te login od nastavnika koji ulazi u aplikaciju. Potrebno je testirati ulazak svakog nastavnika u njihov kolegij |
 | Prioriteti [1-5] | 1 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
