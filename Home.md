@@ -12,7 +12,7 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Identifikator | 1 |
 | -| -
 | Zahtjev | Kreiranje sustava login-a u aplikaciju|
-| Obrazloženje | Sustav je potrebno osigurati od pokušaja ulaza neželjenih korisnika te u svrhe zaštite podataka prema GDPR-u |
+| Obrazloženje | Sustav je potrebno osigurati od pokušaja ulaza neželjenih korisnika te u svrhe zaštite podataka prema GDPR-u. Također u svrhe bilježenja promjena koje nastavnici rade unutar aplikacije|
 | Način provjere | Svaki kolegij ima svoju lozinku te je potrebno unijeti login od tog kolegija te login od nastavnika koji ulazi u aplikaciju. Potrebno je testirati ulazak svakog nastavnika u njihov kolegij |
 | Prioriteti [1-5] | 1 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
@@ -51,18 +51,18 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 6 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Povezati Evaluation Manager s sa sustavom FOInastava|
+| Obrazloženje | Kako bi pri promjeni modela praćenja kolegija ili pri ažuriranju bodovne skale, isti kolegij bio ažuriran i na sustavu FOI nastava tako da studenti budu pravovremeno obavješteni bez potrebe mijenjanja na više platformi|
+| Način provjere | Kada softver izađe pokušat napravit promjene i provjerit jesu li se odrazile|
+| Prioriteti [1-5] | 5 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 7 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Grupni unos ocjena studenata |
+| Obrazloženje | Radi efikasnosti omogućiti označavanje svih studenata koji su ostvarili određenu ocjenu ili broj bodova na kolokviju kako nastavnici nebi gubili vrijeme na sitnicama|
+| Način provjere | Pokušaj grupnog unosa s različitim brojem studenata(od 5 do 300) |
+| Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 8 |
