@@ -35,10 +35,10 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 4 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Kreiranje izvještaja po različitim kriterijama|
+| Obrazloženje | Kreiranje izvještaja uz pomoć "Create report" forme koja se nalazi u padajućem izborniku Početne stranice. Izvještaj grupira studente po kriterijima koje odaberemo(ocjena, rezultat 1.kol., rezultat 2.kol...) |
+| Način provjere | Kreiranje više različitih izvještaja na temelju više kriterija|
+| Prioriteti [1-5] | 4 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 5 |
