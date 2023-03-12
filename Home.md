@@ -67,10 +67,10 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 8 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev |  Prikaz detaljnih rezultata kontinuiranog praćenja|
+| Obrazloženje | Zbog potreba unosa ocjene i provedbe ispitnog roka, potrebno je na kraju akademske godine i semestra, potrebno je nastavniku ispisati sve studente koji su položili preko kontinuiranog praćenja |
+| Način provjere | "Mock test" u kojem će se unijeti lažni podatcii i provjerit vraća li sustav dobre rezultate|
+| Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 9 |
