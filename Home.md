@@ -27,10 +27,10 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 3 |
 | -| -
-| Zahtjev | Mogućnost unosa  |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Mogućnost unosa rezultata kolokvija pojedinog studenta |
+| Obrazloženje | Kako bi student prošao kontinuiranim praćenjem potrebno je omogućiti unos rezultata kolokvija kada se stisne na pojedini profil studenta|
+| Način provjere | Unos više rezultata od različitih studenata|
+| Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 4 |
