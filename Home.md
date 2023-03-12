@@ -51,11 +51,12 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 6 |
 | -| -
-| Zahtjev | Povezati Evaluation Manager s sa sustavom FOInastava|
-| Obrazloženje | Kako bi pri promjeni modela praćenja kolegija ili pri ažuriranju bodovne skale, isti kolegij bio ažuriran i na sustavu FOI nastava tako da studenti budu pravovremeno obavješteni bez potrebe mijenjanja na više platformi|
-| Način provjere | Kada softver izađe pokušat napravit promjene i provjerit jesu li se odrazile|
-| Prioriteti [1-5] | 5 |
+| Zahtjev | Definiranje modela praćenja unutar softvera|
+| Obrazloženje | Kroz programski kod definirat uvjete potpisa i prolaza studenata te na koji način se može ostvariti ocjena na kontinuiranom praćenju|
+| Način provjere | Testiranje s različitim brojem bodova i provjera da li kod obuhvaća sve uvjete|
+| Prioriteti [1-5] | 1 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
+
 
 | Identifikator | 7 |
 | -| -
@@ -73,11 +74,12 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 | Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
+
+
 | Identifikator | 9 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Povezati Evaluation Manager s sa sustavom FOInastava|
+| Obrazloženje | Kako bi pri promjeni modela praćenja kolegija ili pri ažuriranju bodovne skale, isti kolegij bio ažuriran i na sustavu FOI nastava tako da studenti budu pravovremeno obavješteni bez potrebe mijenjanja na više platformi|
+| Način provjere | Kada softver izađe pokušat napravit promjene i provjerit jesu li se odrazile|
+| Prioriteti [1-5] | 5 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
-
