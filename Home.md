@@ -43,10 +43,10 @@ Dijelovi predloška su napravljeni po uzoru na  IEEE 830-1998 dokument u svrhe k
 
 | Identifikator | 5 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Prikaz statističkih podataka kolegija |
+| Obrazloženje | Način uvida nastavniku u njihov kolegij kroz statistike, nastavnik ima uvid u prosječnu ocjenu i medijan kolegija kroz tekuću nastavnu godinu te tako i u prošle akademske godine. Vidi se razlika u rezultatima kroz kolokvije te nastavnik može vijdeti da li je normalna raspodjela rezultata na kolokviju|
+| Način provjere | Unos podataka i provjera statistike |
+| Prioriteti [1-5] | 3 |
 | Izvor/Porijeklo | Model praćenja APP - Korisnički zahtjevi |
 
 | Identifikator | 6 |
